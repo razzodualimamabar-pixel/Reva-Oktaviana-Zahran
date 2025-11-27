@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Panduan Pengguna E-Mading Digital</title>
+<style>
+@media print{.no-print{display:none}body{margin:0}.page-break{page-break-after:always}}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;line-height:1.6;color:#333;background:#fff}
+.container{max-width:900px;margin:0 auto;padding:20px}
+.cover{text-align:center;padding:100px 20px;background:#fff;color:#333;page-break-after:always;border-bottom:3px solid #059669}
+.cover h1{font-size:48px;margin-bottom:20px}
+h1{color:#059669;margin:30px 0 15px;font-size:28px;border-bottom:3px solid #059669;padding-bottom:10px}
+h2{color:#047857;margin:25px 0 12px;font-size:22px}
+h3{color:#065f46;margin:20px 0 10px;font-size:18px}
+p,li{margin:10px 0}
+ul,ol{margin:10px 0 10px 30px}
+.screenshot{border:2px solid #e2e8f0;padding:15px;margin:20px 0;background:#f8fafc;min-height:350px;text-align:center}
+.screenshot img{max-width:100%;height:auto;border:1px solid #cbd5e1}
+.placeholder{color:#94a3b8;font-style:italic;padding:50px;background:#fff;border:2px dashed #cbd5e1;border-radius:8px}
+table{width:100%;border-collapse:collapse;margin:15px 0}
+th,td{border:1px solid #e2e8f0;padding:10px;text-align:left}
+th{background:#f1f5f9;font-weight:bold}
+.note{background:#fef3c7;border-left:4px solid #f59e0b;padding:15px;margin:15px 0}
+.tip{background:#d1fae5;border-left:4px solid #059669;padding:15px;margin:15px 0}
+.btn-print{position:fixed;bottom:20px;right:20px;background:#059669;color:#fff;padding:15px 30px;border:none;border-radius:8px;cursor:pointer;font-size:16px;box-shadow:0 4px 12px rgba(0,0,0,0.2);z-index:999}
+.btn-print:hover{background:#047857}
+.step{background:#f8fafc;padding:15px;margin:15px 0;border-left:4px solid #059669;border-radius:4px}
+.step-number{background:#059669;color:#fff;padding:5px 15px;border-radius:20px;font-weight:bold;display:inline-block;margin-bottom:10px}
+</style>
+</head>
+<body>
+<button class="btn-print no-print" onclick="window.print()">🖨️ Print / Save PDF</button>
+
+<div class="cover">
+<img src="logo bn.png" alt="Logo Sekolah" style="width:150px;height:150px;margin-bottom:20px">
+<h1 style="color:#059669">📚 PANDUAN PENGGUNA</h1>
+<h2 style="color:#047857">E-MADING DIGITAL SEKOLAH</h2>
+<p style="margin-top:40px;color:#333">Panduan Lengkap Penggunaan Sistem</p>
+<p style="color:#333">SMK Bakti Nusantara 666</p>
+<p style="color:#666">Versi 1.0 - 2024</p>
+</div>
+
+<div class="container">
+<h1 style="text-align:center;color:#059669;margin-bottom:30px">DAFTAR ISI</h1>
+
+<div style="background:#f8fafc;padding:30px;border-radius:10px;margin-bottom:40px">
+<h2 style="color:#047857;margin-bottom:20px">BAB 1: INSTALASI & SETUP</h2>
+<ul style="list-style:none;padding-left:20px">
+<li style="margin:8px 0">1.1 Persiapan Awal</li>
+<li style="margin:8px 0;padding-left:20px">1.1.1 Download & Install XAMPP</li>
+<li style="margin:8px 0;padding-left:20px">1.1.2 Jalankan XAMPP Control Panel</li>
+<li style="margin:8px 0;padding-left:20px">1.1.3 Copy Folder Projek</li>
+<li style="margin:8px 0;padding-left:20px">1.1.4 Import Database</li>
+<li style="margin:8px 0;padding-left:20px">1.1.5 Akses Aplikasi</li>
+</ul>
+
+<h2 style="color:#047857;margin:20px 0">BAB 2: PANDUAN PENGUNJUNG</h2>
+<ul style="list-style:none;padding-left:20px">
+<li style="margin:8px 0">2.1 Mengakses Halaman Publik</li>
+<li style="margin:8px 0;padding-left:20px">2.1.1 Buka Halaman Utama</li>
+<li style="margin:8px 0;padding-left:20px">2.1.2 Mencari Artikel</li>
+<li style="margin:8px 0;padding-left:20px">2.1.3 Membaca Artikel</li>
+</ul>
+
+<h2 style="color:#047857;margin:20px 0">BAB 3: PANDUAN SISWA</h2>
+<ul style="list-style:none;padding-left:20px">
+<li style="margin:8px 0">3.1 Registrasi Akun</li>
+<li style="margin:8px 0;padding-left:20px">3.1.1 Buka Halaman Registrasi</li>
+<li style="margin:8px 0;padding-left:20px">3.1.2 Isi Form Registrasi</li>
+<li style="margin:8px 0;padding-left:20px">3.1.3 Submit Registrasi</li>
+<li style="margin:8px 0">3.2 Login ke Sistem</li>
+<li style="margin:8px 0;padding-left:20px">3.2.1 Buka Halaman Login</li>
+<li style="margin:8px 0;padding-left:20px">3.2.2 Masukkan Kredensial</li>
+<li style="margin:8px 0;padding-left:20px">3.2.3 Dashboard Siswa</li>
+<li style="margin:8px 0">3.3 Menulis Artikel</li>
+<li style="margin:8px 0;padding-left:20px">3.3.1 Buka Form Artikel</li>
+<li style="margin:8px 0;padding-left:20px">3.3.2 Isi Form Artikel</li>
+<li style="margin:8px 0;padding-left:20px">3.3.3 Upload Gambar</li>
+<li style="margin:8px 0;padding-left:20px">3.3.4 Submit Artikel</li>
+<li style="margin:8px 0">3.4 Mengelola Artikel</li>
+<li style="margin:8px 0;padding-left:20px">3.4.1 Lihat Daftar Artikel</li>
+<li style="margin:8px 0;padding-left:20px">3.4.2 Edit Artikel</li>
+</ul>
+
+<h2 style="color:#047857;margin:20px 0">BAB 4: PANDUAN GURU</h2>
+<ul style="list-style:none;padding-left:20px">
+<li style="margin:8px 0">4.1 Login Guru</li>
+<li style="margin:8px 0;padding-left:20px">4.1.1 Login dengan Akun Guru</li>
+<li style="margin:8px 0;padding-left:20px">4.1.2 Dashboard Guru</li>
+<li style="margin:8px 0">4.2 Verifikasi Artikel Siswa</li>
+<li style="margin:8px 0;padding-left:20px">4.2.1 Buka Daftar Artikel Pending</li>
+<li style="margin:8px 0;padding-left:20px">4.2.2 Baca Artikel Siswa</li>
+<li style="margin:8px 0;padding-left:20px">4.2.3 Verifikasi atau Tolak</li>
+</ul>
+
+<h2 style="color:#047857;margin:20px 0">BAB 5: PANDUAN ADMIN</h2>
+<ul style="list-style:none;padding-left:20px">
+<li style="margin:8px 0">5.1 Login Admin</li>
+<li style="margin:8px 0;padding-left:20px">5.1.1 Login dengan Akun Admin</li>
+<li style="margin:8px 0;padding-left:20px">5.1.2 Dashboard Admin</li>
+<li style="margin:8px 0">5.2 Mengelola User</li>
+<li style="margin:8px 0;padding-left:20px">5.2.1 Buka Halaman Kelola User</li>
+<li style="margin:8px 0;padding-left:20px">5.2.2 Aktifkan User Pending</li>
+<li style="margin:8px 0">5.3 Publikasi Artikel</li>
+<li style="margin:8px 0;padding-left:20px">5.3.1 Lihat Artikel Verified</li>
+<li style="margin:8px 0;padding-left:20px">5.3.2 Publikasikan Artikel</li>
+<li style="margin:8px 0">5.4 Mengelola Kategori</li>
+<li style="margin:8px 0;padding-left:20px">5.4.1 Buka Halaman Kategori</li>
+<li style="margin:8px 0;padding-left:20px">5.4.2 Tambah Kategori Baru</li>
+</ul>
+
+<h2 style="color:#047857;margin:20px 0">BAB 6: FAQ & TROUBLESHOOTING</h2>
+<ul style="list-style:none;padding-left:20px">
+<li style="margin:8px 0">6.1 Masalah Umum</li>
+<li style="margin:8px 0">6.2 Default Login Credentials</li>
+<li style="margin:8px 0">6.3 Alur Publikasi Artikel</li>
+</ul>
+</div>
+
+<div class="page-break"></div>
+
+<h1>BAB 1: INSTALASI & SETUP</h1>
+
+<h2>1.1 Persiapan Awal</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Download & Install XAMPP</h3>
+<p>Download XAMPP dari https://www.apachefriends.org</p>
+<div class="screenshot">
+<img src="screenshots/xampp-installer.png" alt="XAMPP Installer">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Jalankan XAMPP Control Panel</h3>
+<p>Buka XAMPP Control Panel dan klik Start pada Apache dan MySQL</p>
+<div class="screenshot">
+<img src="screenshots/xampp-control-panel.png .png" alt="XAMPP Control Panel">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 3</span>
+<h3>Copy Folder Projek</h3>
+<p>Copy folder "revaujikom" ke C:\xampp\htdocs\ (Windows) atau /Applications/XAMPP/xamppfiles/htdocs/ (Mac)</p>
+<div class="screenshot">
+<img src="screenshots/folder-htdocs.png  .png" alt="Folder htdocs">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 4</span>
+<h3>Import Database</h3>
+<p>1. Buka browser, akses http://localhost/phpmyadmin</p>
+<p>2. Klik "New" untuk membuat database baru</p>
+<p>3. Nama database: mading_sekolah</p>
+<p>4. Klik tab "Import" dan pilih file database.sql</p>
+<div class="screenshot">
+<img src="screenshots/phpmyadmin.png" alt="phpMyAdmin">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 5</span>
+<h3>Akses Aplikasi</h3>
+<p>Buka browser dan akses: http://localhost/revaujikom/public_home.php</p>
+<div class="screenshot">
+<img src="screenshots/halaman-utama.png" alt="Halaman Utama">
+</div>
+</div>
+
+<div class="page-break"></div>
+
+<h1>BAB 2: PANDUAN PENGUNJUNG</h1>
+
+<h2>2.1 Mengakses Halaman Publik</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Buka Halaman Utama</h3>
+<p>Akses http://localhost/revaujikom/public_home.php untuk melihat artikel terbaru</p>
+<div class="screenshot">
+<img src="screenshots/halaman-publik.png" alt="Halaman Publik">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Mencari Artikel</h3>
+<p>Gunakan search bar di bagian atas untuk mencari artikel berdasarkan judul, penulis, atau kategori</p>
+<div class="screenshot">
+<img src="screenshots/search-artikel.png" alt="Search Artikel">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 3</span>
+<h3>Membaca Artikel</h3>
+<p>Klik tombol "Baca Artikel" untuk melihat artikel lengkap</p>
+<div class="screenshot">
+<img src="screenshots/detail-artikel.png" alt="Detail Artikel">
+</div>
+</div>
+
+<div class="page-break"></div>
+
+<h1>BAB 3: PANDUAN SISWA</h1>
+
+<h2>3.1 Registrasi Akun</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Buka Halaman Registrasi</h3>
+<p>Klik tombol "Login" lalu pilih "Daftar Akun Baru"</p>
+<div class="screenshot">
+<img src="screenshots/halaman-registrasi.png" alt="Halaman Registrasi">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Isi Form Registrasi</h3>
+<p>Masukkan username, email, password, dan konfirmasi password</p>
+<div class="screenshot">
+<img src="screenshots/form-registrasi-terisi.png" alt="Form Registrasi Terisi">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 3</span>
+<h3>Submit Registrasi</h3>
+<p>Klik "Daftar Sekarang" dan tunggu approval dari admin</p>
+<div class="screenshot">
+<img src="screenshots/sukses-registrasi.png" alt="Sukses Registrasi">
+</div>
+</div>
+
+<h2>3.2 Login ke Sistem</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Buka Halaman Login</h3>
+<p>Akses http://localhost/revaujikom/auth_login.php</p>
+<div class="screenshot">
+<img src="screenshots/halaman-login.png" alt="Halaman Login">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Masukkan Kredensial</h3>
+<p>Input username dan password, lalu klik "Masuk ke Dashboard"</p>
+<div class="screenshot">
+<img src="screenshots/halaman-login.png" alt="Form Login">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 3</span>
+<h3>Dashboard Siswa</h3>
+<p>Setelah login berhasil, Anda akan masuk ke dashboard siswa</p>
+<div class="screenshot">
+<img src="screenshots/dashboard-siswa.png  .png" alt="Dashboard Siswa">
+</div>
+</div>
+
+<h2>3.3 Menulis Artikel</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Buka Form Artikel</h3>
+<p>Klik menu "Tulis Artikel" di sidebar</p>
+<div class="screenshot">
+<img src="screenshots/form-tulis-artikel.png" alt="Form Tulis Artikel">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Isi Form Artikel</h3>
+<p>Masukkan judul, pilih kategori, tulis konten, dan upload gambar (opsional)</p>
+<div class="screenshot">
+<img src="screenshots/form-artikel-terisi.png" alt="Form Artikel Terisi">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 3</span>
+<h3>Upload Gambar</h3>
+<p>Klik "Choose File" untuk memilih gambar dari komputer (max 5MB)</p>
+<div class="screenshot">
+<img src="screenshots/upload-gambar.png" alt="Upload Gambar">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 4</span>
+<h3>Submit Artikel</h3>
+<p>Klik "Publikasikan Artikel" untuk mengirim ke verifikasi guru</p>
+<div class="screenshot">
+<img src="screenshots/sukses-submit-artikel.png" alt="Sukses Submit Artikel">
+</div>
+</div>
+
+<h2>3.4 Mengelola Artikel</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Lihat Daftar Artikel</h3>
+<p>Klik menu "Artikel Saya" untuk melihat semua artikel Anda</p>
+<div class="screenshot">
+<img src="screenshots/daftar-artikel-siswa.png" alt="Daftar Artikel Siswa">
+</div>
+</div>
+
+<div class="tip">
+<strong>💡 Status Artikel:</strong><br>
+• Draft (Abu-abu): Artikel belum selesai<br>
+• Pending (Kuning): Menunggu verifikasi guru<br>
+• Published (Hijau): Artikel sudah dipublikasi
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Edit Artikel</h3>
+<p>Klik tombol "Edit" pada artikel dengan status Draft atau Pending</p>
+<div class="screenshot">
+<img src="screenshots/form-edit-artikel.png" alt="Form Edit Artikel">
+</div>
+</div>
+
+<div class="page-break"></div>
+
+<h1>BAB 4: PANDUAN GURU</h1>
+
+<h2>4.1 Login Guru</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Login dengan Akun Guru</h3>
+<p>Gunakan username dan password guru untuk login</p>
+<div class="screenshot">
+<img src="screenshots/login-guru.png" alt="Login Guru">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Dashboard Guru</h3>
+<p>Setelah login, Anda akan melihat dashboard guru dengan menu verifikasi</p>
+<div class="screenshot">
+<img src="screenshots/dashboard-guru.png" alt="Dashboard Guru">
+</div>
+</div>
+
+<h2>4.2 Verifikasi Artikel Siswa</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Buka Daftar Artikel Pending</h3>
+<p>Klik menu "Verifikasi Artikel" untuk melihat artikel siswa yang menunggu verifikasi</p>
+<div class="screenshot">
+<img src="screenshots/daftar-artikel-pending.png" alt="Daftar Artikel Pending">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Baca Artikel Siswa</h3>
+<p>Klik "Lihat Detail" untuk membaca artikel lengkap</p>
+<div class="screenshot">
+<img src="screenshots/detail-artikel-siswa.png" alt="Detail Artikel Siswa">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 3</span>
+<h3>Verifikasi atau Tolak</h3>
+<p>Klik "Verifikasi" jika artikel layak, atau "Tolak" jika tidak sesuai</p>
+<div class="screenshot">
+<img src="screenshots/tombol-verifikasi.png .png" alt="Tombol Verifikasi">
+</div>
+</div>
+
+<div class="page-break"></div>
+
+<h1>BAB 5: PANDUAN ADMIN</h1>
+
+<h2>5.1 Login Admin</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Login dengan Akun Admin</h3>
+<p>Username: admin | Password: admin123</p>
+<div class="screenshot">
+<img src="screenshots/login-admin.png" alt="Login Admin">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Dashboard Admin</h3>
+<p>Dashboard menampilkan statistik lengkap sistem</p>
+<div class="screenshot">
+<img src="screenshots/dashboard-admin.png" alt="Dashboard Admin">
+</div>
+</div>
+
+<h2>5.2 Mengelola User</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Buka Halaman Kelola User</h3>
+<p>Klik menu "Kelola User" di sidebar</p>
+<div class="screenshot">
+<img src="screenshots/kelola-user.png" alt="Kelola User">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Aktifkan User Pending</h3>
+<p>Cari user dengan status "Pending", klik "Edit", pilih role (Admin/Guru/Siswa), lalu klik "Update"</p>
+<div class="screenshot">
+<img src="screenshots/form-set-role.png" alt="Form Set Role">
+</div>
+</div>
+
+<h2>5.3 Publikasi Artikel</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Lihat Artikel Verified</h3>
+<p>Klik menu "Kelola Artikel" dan filter artikel dengan status "Verified"</p>
+<div class="screenshot">
+<img src="screenshots/artikel-verified.png" alt="Artikel Verified">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Publikasikan Artikel</h3>
+<p>Klik tombol "Publikasikan" pada artikel yang siap dipublikasi</p>
+<div class="screenshot">
+<img src="screenshots/tombol-publikasi.png" alt="Tombol Publikasi">
+</div>
+</div>
+
+<h2>5.4 Mengelola Kategori</h2>
+<div class="step">
+<span class="step-number">Langkah 1</span>
+<h3>Buka Halaman Kategori</h3>
+<p>Klik menu "Kategori" di sidebar</p>
+<div class="screenshot">
+<img src="screenshots/kelola-kategori.png" alt="Kelola Kategori">
+</div>
+</div>
+
+<div class="step">
+<span class="step-number">Langkah 2</span>
+<h3>Tambah Kategori Baru</h3>
+<p>Klik "Tambah Kategori", isi nama dan deskripsi, lalu klik "Simpan"</p>
+<div class="screenshot">
+<img src="screenshots/kelola-kategori.png" alt="Form Tambah Kategori">
+</div>
+</div>
+
+<div class="page-break"></div>
+
+<h1>BAB 6: FAQ & TROUBLESHOOTING</h1>
+
+<h2>6.1 Masalah Umum</h2>
+
+<div class="note">
+<h3>❌ Tidak Bisa Akses Aplikasi</h3>
+<p><strong>Solusi:</strong></p>
+<ul>
+<li>Pastikan Apache dan MySQL di XAMPP sudah running</li>
+<li>Cek URL: http://localhost/revaujikom/public_home.php</li>
+<li>Cek folder projek ada di htdocs</li>
+</ul>
+</div>
+
+<div class="note">
+<h3>❌ Error Database Connection</h3>
+<p><strong>Solusi:</strong></p>
+<ul>
+<li>Pastikan MySQL di XAMPP sudah running</li>
+<li>Cek database mading_sekolah sudah dibuat</li>
+<li>Import ulang database.sql</li>
+</ul>
+</div>
+
+<div class="note">
+<h3>❌ Gambar Tidak Muncul</h3>
+<p><strong>Solusi:</strong></p>
+<ul>
+<li>Cek folder uploads/ ada dan bisa ditulis</li>
+<li>Cek ukuran file tidak melebihi 5MB</li>
+<li>Format file harus JPG, PNG, atau JPEG</li>
+</ul>
+</div>
+
+<h2>6.2 Default Login Credentials</h2>
+<table>
+<tr><th>Role</th><th>Username</th><th>Password</th></tr>
+<tr><td>Admin</td><td>admin</td><td>admin123</td></tr>
+<tr><td>Guru</td><td>guru1</td><td>guru123</td></tr>
+<tr><td>Siswa</td><td>siswa1</td><td>siswa123</td></tr>
+</table>
+
+<h2>6.3 Alur Publikasi Artikel</h2>
+<div class="tip">
+<p><strong>Siswa Menulis Artikel</strong></p>
+<p>↓</p>
+<p><strong>Status: PENDING</strong> (Menunggu Guru)</p>
+<p>↓</p>
+<p><strong>Guru Verifikasi</strong></p>
+<p>↓</p>
+<p><strong>Status: VERIFIED</strong> (Menunggu Admin)</p>
+<p>↓</p>
+<p><strong>Admin Publikasi</strong></p>
+<p>↓</p>
+<p><strong>Status: PUBLISHED</strong> (Muncul di Halaman Publik)</p>
+</div>
+
+<div style="text-align:center;margin-top:50px;padding:30px;color:#64748b">
+<p><strong>E-Mading Digital Sekolah</strong></p>
+<p>SMK Bakti Nusantara 666</p>
+<p>Versi 1.0 - 2024</p>
+</div>
+
+</div>
+</body>
+</html>

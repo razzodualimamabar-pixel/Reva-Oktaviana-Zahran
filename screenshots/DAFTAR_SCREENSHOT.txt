@@ -1,0 +1,74 @@
+DAFTAR SCREENSHOT YANG DIBUTUHKAN
+==================================
+
+Total: 31 screenshot
+
+A. INSTALASI & SETUP (5 screenshot)
+------------------------------------
+01-xampp-installer.png          - Proses instalasi XAMPP
+02-xampp-control-panel.png      - XAMPP Control Panel (Apache & MySQL running)
+03-folder-htdocs.png             - Folder revaujikom di htdocs
+04-phpmyadmin.png                - phpMyAdmin dengan database mading_sekolah
+05-halaman-utama.png             - Halaman public_home.php
+
+B. PENGUNJUNG (3 screenshot)
+-----------------------------
+06-halaman-publik.png            - Halaman publik dengan daftar artikel
+07-search-artikel.png            - Fitur pencarian artikel
+08-detail-artikel.png            - Halaman detail artikel (read.php)
+
+C. SISWA (11 screenshot)
+------------------------
+09-halaman-registrasi.png        - Form registrasi (register.php)
+10-form-registrasi-terisi.png    - Form registrasi dengan data contoh
+11-sukses-registrasi.png         - Pesan sukses registrasi
+12-halaman-login.png             - Form login (auth_login.php)
+13-dashboard-siswa.png           - Dashboard siswa (siswa_panel.php)
+14-form-tulis-artikel.png        - Form tulis artikel kosong
+15-form-artikel-terisi.png       - Form artikel dengan data lengkap
+16-upload-gambar.png             - Proses upload gambar
+17-sukses-submit-artikel.png     - Pesan sukses submit artikel
+18-daftar-artikel-siswa.png      - Daftar artikel siswa (siswa_articles.php)
+19-form-edit-artikel.png         - Form edit artikel (siswa_edit.php)
+
+D. GURU (5 screenshot)
+----------------------
+20-login-guru.png                - Login sebagai guru
+21-dashboard-guru.png            - Dashboard guru (guru_panel.php)
+22-daftar-artikel-pending.png    - Daftar artikel pending verifikasi
+23-detail-artikel-siswa.png      - Detail artikel siswa dengan tombol verifikasi
+24-tombol-verifikasi.png         - Tombol verifikasi dan tolak
+
+E. ADMIN (7 screenshot)
+-----------------------
+25-login-admin.png               - Login sebagai admin
+26-dashboard-admin.png           - Dashboard admin dengan statistik
+27-kelola-user.png               - Halaman kelola user (admin_users.php)
+28-form-set-role.png             - Form set role user
+29-artikel-verified.png          - Daftar artikel verified
+30-tombol-publikasi.png          - Tombol publikasi artikel
+31-kelola-kategori.png           - Halaman kelola kategori
+
+CARA MENGAMBIL SCREENSHOT
+=========================
+
+Windows:
+- Tekan Windows + Shift + S (Snipping Tool)
+- Atau tekan PrtScn lalu paste di Paint
+
+Mac:
+- Tekan Cmd + Shift + 3 (Full screen)
+- Tekan Cmd + Shift + 4 (Selected area)
+- Tekan Cmd + Shift + 4 + Space (Window)
+
+Browser Extension:
+- Awesome Screenshot
+- Nimbus Screenshot
+- Full Page Screen Capture
+
+TIPS:
+- Gunakan resolusi minimal 1366x768
+- Pastikan UI terlihat jelas
+- Gunakan data contoh yang relevan
+- Simpan dengan format PNG atau JPG
+- Nama file sesuai dengan daftar di atas

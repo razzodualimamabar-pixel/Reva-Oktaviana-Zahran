@@ -1,0 +1,83 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║   📚 CARA MENGGUNAKAN PANDUAN PENGGUNA                        ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+✅ FILE YANG DIBUAT:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PANDUAN_LENGKAP.html - Panduan pengguna lengkap dengan placeholder foto
+
+
+═══════════════════════════════════════════════════════════════
+  CARA 1: LANGSUNG PRINT KE PDF (TANPA FOTO) - 2 MENIT
+═══════════════════════════════════════════════════════════════
+
+1. Buka browser (Chrome/Edge)
+2. Akses: http://localhost/revaujikom/PANDUAN_LENGKAP.html
+3. Klik tombol "Print / Save PDF" (pojok kanan bawah)
+4. Pilih "Save as PDF"
+5. Klik "Save"
+6. SELESAI! ✅
+
+
+═══════════════════════════════════════════════════════════════
+  CARA 2: LENGKAP DENGAN FOTO (RECOMMENDED) - 2-3 JAM
+═══════════════════════════════════════════════════════════════
+
+FASE 1: AMBIL SCREENSHOT
+────────────────────────
+1. Jalankan aplikasi
+2. Ambil screenshot untuk setiap langkah
+3. Simpan ke folder screenshots/
+
+FASE 2: EDIT HTML
+─────────────────
+1. Buka PANDUAN_LENGKAP.html dengan text editor
+2. Cari: <div class="placeholder">
+3. Ganti dengan: <img src="screenshots/nama-file.png">
+4. Save file
+
+FASE 3: GENERATE PDF
+────────────────────
+1. Buka PANDUAN_LENGKAP.html di browser
+2. Klik "Print / Save PDF"
+3. Save as PDF
+4. SELESAI! ✅
+
+
+═══════════════════════════════════════════════════════════════
+  ISI PANDUAN
+═══════════════════════════════════════════════════════════════
+
+BAB 1: Instalasi & Setup (5 langkah)
+BAB 2: Panduan Pengunjung (3 langkah)
+BAB 3: Panduan Siswa (11 langkah)
+BAB 4: Panduan Guru (6 langkah)
+BAB 5: Panduan Admin (8 langkah)
+BAB 6: FAQ & Troubleshooting
+
+Total: 33 langkah dengan placeholder foto
+
+
+═══════════════════════════════════════════════════════════════
+  TIPS SCREENSHOT
+═══════════════════════════════════════════════════════════════
+
+Windows: Windows + Shift + S
+Mac: Cmd + Shift + 4
+Browser: Extension "Awesome Screenshot"
+
+Format: PNG atau JPG
+Ukuran: Max 2MB per file
+Resolusi: 1920x1080 atau lebih kecil
+
+
+═══════════════════════════════════════════════════════════════
+
+Selamat menggunakan! 🎉
+
+E-Mading Digital Sekolah - Versi 1.0 - 2024
+
+═══════════════════════════════════════════════════════════════

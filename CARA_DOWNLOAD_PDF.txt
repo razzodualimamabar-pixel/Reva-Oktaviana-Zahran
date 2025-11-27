@@ -1,0 +1,160 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║   ✅ PANDUAN LENGKAP DENGAN SCREENSHOT SUDAH SIAP!            ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📊 STATISTIK:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ 33 Screenshot terintegrasi
+✅ 6 BAB lengkap
+✅ 33 Langkah detail
+✅ Siap di-download sebagai PDF
+
+
+═══════════════════════════════════════════════════════════════
+  CARA DOWNLOAD PDF - 3 LANGKAH MUDAH
+═══════════════════════════════════════════════════════════════
+
+LANGKAH 1: Buka Panduan di Browser
+───────────────────────────────────
+Buka browser (Chrome/Edge) dan akses:
+
+http://localhost/revaujikom/PANDUAN_LENGKAP.html
+
+
+LANGKAH 2: Print / Save as PDF
+───────────────────────────────
+• Klik tombol "Print / Save PDF" (pojok kanan bawah)
+  ATAU
+• Tekan Ctrl+P (Windows) / Cmd+P (Mac)
+
+
+LANGKAH 3: Simpan sebagai PDF
+──────────────────────────────
+Pada dialog print:
+✓ Destination: Save as PDF
+✓ Paper size: A4
+✓ Margins: Default
+✓ Scale: Default (100%)
+✓ Background graphics: CENTANG ✓
+
+Klik "Save" dan beri nama:
+PANDUAN_E-MADING_DIGITAL.pdf
+
+SELESAI! ✅
+
+
+═══════════════════════════════════════════════════════════════
+  ISI PANDUAN
+═══════════════════════════════════════════════════════════════
+
+BAB 1: INSTALASI & SETUP
+• Langkah 1: Download & Install XAMPP ✅
+• Langkah 2: Jalankan XAMPP Control Panel ✅
+• Langkah 3: Copy Folder Projek ✅
+• Langkah 4: Import Database ✅
+• Langkah 5: Akses Aplikasi ✅
+
+BAB 2: PANDUAN PENGUNJUNG
+• Langkah 1: Buka Halaman Utama ✅
+• Langkah 2: Mencari Artikel ✅
+• Langkah 3: Membaca Artikel ✅
+
+BAB 3: PANDUAN SISWA
+• Langkah 1-3: Registrasi Akun ✅
+• Langkah 4-6: Login ke Sistem ✅
+• Langkah 7-10: Menulis Artikel ✅
+• Langkah 11-12: Mengelola Artikel ✅
+
+BAB 4: PANDUAN GURU
+• Langkah 1-2: Login Guru ✅
+• Langkah 3-5: Verifikasi Artikel Siswa ✅
+
+BAB 5: PANDUAN ADMIN
+• Langkah 1-2: Login Admin ✅
+• Langkah 3-4: Mengelola User ✅
+• Langkah 5-6: Publikasi Artikel ✅
+• Langkah 7-8: Mengelola Kategori ✅
+
+BAB 6: FAQ & TROUBLESHOOTING
+• Masalah Umum & Solusi
+• Default Login Credentials
+• Alur Publikasi Artikel
+
+
+═══════════════════════════════════════════════════════════════
+  SCREENSHOT YANG TERINTEGRASI
+═══════════════════════════════════════════════════════════════
+
+✅ xampp-installer.png
+✅ xampp-control-panel.png
+✅ folder-htdocs.png
+✅ phpmyadmin.png
+✅ halaman-utama.png
+✅ halaman-publik.png
+✅ search-artikel.png
+✅ detail-artikel.png
+✅ halaman-registrasi.png
+✅ form-registrasi-terisi.png
+✅ sukses-registrasi.png
+✅ halaman-login.png
+✅ dashboard-siswa.png
+✅ form-tulis-artikel.png
+✅ form-artikel-terisi.png
+✅ upload-gambar.png
+✅ sukses-submit-artikel.png
+✅ daftar-artikel-siswa.png
+✅ form-edit-artikel.png
+✅ login-guru.png
+✅ dashboard-guru.png
+✅ daftar-artikel-pending.png
+✅ detail-artikel-siswa.png
+✅ tombol-verifikasi.png
+✅ login-admin.png
+✅ dashboard-admin.png
+✅ kelola-user.png
+✅ form-set-role.png
+✅ artikel-verified.png
+✅ tombol-publikasi.png
+✅ kelola-kategori.png
+
+
+═══════════════════════════════════════════════════════════════
+  TIPS DOWNLOAD PDF
+═══════════════════════════════════════════════════════════════
+
+✓ Gunakan Chrome atau Edge untuk hasil terbaik
+✓ Pastikan "Background graphics" dicentang
+✓ Pilih ukuran kertas A4
+✓ Jangan ubah scale (biarkan 100%)
+✓ Hasil PDF akan sekitar 30-40 halaman
+
+
+═══════════════════════════════════════════════════════════════
+  TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+❌ Screenshot tidak muncul
+   ✓ Pastikan folder screenshots/ ada
+   ✓ Pastikan semua file screenshot ada di folder
+   ✓ Refresh browser (Ctrl+F5 / Cmd+Shift+R)
+
+❌ PDF tidak rapi
+   ✓ Gunakan Chrome/Edge
+   ✓ Centang "Background graphics"
+   ✓ Pilih ukuran A4
+
+❌ File PDF terlalu besar
+   ✓ Kompres PDF online di ilovepdf.com
+   ✓ Atau gunakan Adobe Acrobat
+
+
+═══════════════════════════════════════════════════════════════
+
+Selamat! Panduan Anda sudah lengkap dengan screenshot! 🎉
+
+E-Mading Digital Sekolah - Versi 1.0 - 2024
+
+═══════════════════════════════════════════════════════════════
